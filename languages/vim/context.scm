@@ -1,30 +1,26 @@
 (if_statement
-  condition: (_)? @context.final) @context
+  (body) @context.end) @context
 
-(elseif_clause
-  condition: (_)? @context.final) @context
+(elseif_statement
+  (body) @context.end) @context
 
-(else_clause) @context
+(else_statement
+  (body) @context.end) @context
 
 (function_definition
-  [
-    (function_declaration)
-    "range"
-    "abort"
-    "dict"
-    "closure"
-  ]+ @context.final) @context
+  (body) @context.end) @context
 
 (while_loop
-  condition: (_)? @context.final) @context
+  (body) @context.end) @context
 
 (for_loop
-  iterable: (_)? @context.final) @context
+  (body) @context.end) @context
 
-(try_statement) @context
+(try_statement
+  (body) @context.end) @context
 
-(catch_clause) @context
+(catch_statement
+  (body) @context.end) @context
 
-(finally_clause) @context
-
-(augroup_statement) @context
+(finally_statement
+  (body) @context.end) @context
