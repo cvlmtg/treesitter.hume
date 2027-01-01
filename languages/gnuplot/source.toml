@@ -1,6 +1,6 @@
 [upstream]
 helix = "ba40e547426b0f9896c8bdc699a4ab11f2b37dbc"
-folds = "19bdfc04f40ed2ccb3340591d125f759b0406875"
+folds = "3ca18ed2ea06d79102f9996e06551a5af2ec1814"
 
 [grammar]
 url = "https://codeberg.org/maribu/tree-sitter-gnuplot"

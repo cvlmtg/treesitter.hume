@@ -1,6 +1,6 @@
 [upstream]
 helix = "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4"
-folds = "19bdfc04f40ed2ccb3340591d125f759b0406875"
+folds = "3ca18ed2ea06d79102f9996e06551a5af2ec1814"
 
 [grammar]
 url = "https://github.com/ember-tooling/tree-sitter-glimmer-javascript"
