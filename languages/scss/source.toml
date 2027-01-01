@@ -1,10 +1,10 @@
 [upstream]
 helix = "ba40e547426b0f9896c8bdc699a4ab11f2b37dbc"
-context = "8decd73460d26ef0a0befb745d022dd1fc2c38b8"
-folds = "19bdfc04f40ed2ccb3340591d125f759b0406875"
+context = "31ec3ecf0e9b3b62d6e725e4aeba5c4d19699800"
+folds = "3ca18ed2ea06d79102f9996e06551a5af2ec1814"
 
 [grammar]
-url = "https://github.com/serenadeai/tree-sitter-scss"
-rev = "c478c6868648eff49eb04a4df90d703dc45b312a"
+url = "https://github.com/simeonoff/tree-sitter-scss"
+rev = "db0072fc9af1a2b488b646b4e6360e96541f495d"
 subpath = ""
 symbol = "tree_sitter_scss"
